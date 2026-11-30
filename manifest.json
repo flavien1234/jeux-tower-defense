@@ -1,0 +1,10 @@
+{
+  "name": "Zombie Defense",
+  "short_name": "Zombie Defense",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0d0f0c",
+  "theme_color": "#0d0f0c",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
